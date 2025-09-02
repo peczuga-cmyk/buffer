@@ -1,0 +1,16 @@
+Bufferbloat Optimizer Report
+
+Baseline score: 0.00 ms
+Final score: 0.00 ms
+
+Kept tweaks:
+- sysctl:net.ipv4.tcp_congestion_control=bbr
+- sysctl:net.ipv4.tcp_congestion_control=cubic
+- sysctl:net.ipv4.tcp_congestion_control=reno
+- sysctl:net.ipv4.tcp_timestamps=0
+- sysctl:net.ipv4.tcp_timestamps=1
+
+Rejected tweaks:
+
+Log:
+- Baseline score (loaded): 0.00 ms
